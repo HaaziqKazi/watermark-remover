@@ -1,0 +1,19 @@
+[project]
+name = "watermark-remover"
+version = "0.1.0"
+description = "Remove watermarks from AI-generated videos"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "opencv-python-headless",
+]
+
+[project.scripts]
+watermark-remover = "watermark_remover.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.setuptools.packages.find]
+where = ["src"]
